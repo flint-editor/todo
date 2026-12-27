@@ -1,0 +1,75 @@
+# Run by tests/run.sh: flint PROJECT --headless 1200x760 --extensions DIR --script this file, in the
+# project the script makes. Every print-* line's output is compared with tests/todo.expected.
+wait 600
+print-extensions
+# the sidebar: by file, a plus on what the branch added; the ignored and the vendored file are out
+view-show todo
+wait 500
+wait 500
+print-views
+print-view todo
+print-status
+# Enter on a row (the second of bucket.go) opens the file at its line
+view-focus todo
+key Down
+key Down
+key Return
+wait 400
+wait 400
+print-state
+# the tags of the open document are marked: a decoration type per tag
+print-present deco
+# Next and Previous go around the file's tags
+cmd todo.next
+wait 300
+wait 300
+print-state
+cmd todo.next
+wait 300
+wait 300
+print-state
+cmd todo.previous
+wait 300
+wait 300
+print-state
+# only what the branch added
+cmd todo.toggle_branch
+wait 400
+wait 400
+print-view todo
+# by tag, in the settings' order
+cmd todo.toggle_group
+wait 400
+wait 400
+print-view todo
+cmd todo.toggle_branch
+cmd todo.toggle_group
+# the panel's table
+cmd todo.list
+wait 500
+wait 500
+print-panel-tabs
+print-view list
+# typing: the mark and the row follow once the typing pauses; saving makes the line the branch's
+open proj/src/store.py
+wait 400
+wait 400
+key ctrl+End
+type # FIXME typed now
+wait 900
+wait 400
+print-present deco
+view-show todo
+wait 300
+print-view todo
+cmd save
+wait 600
+wait 600
+print-view todo
+print-status
+# the tags are a setting: one tag left
+ext-setting todo tags TODO
+wait 600
+wait 600
+print-view todo
+print-present deco

@@ -1,0 +1,83 @@
+flint-editor/todo state=running pid=PID cmds=todo.show,todo.list,todo.next,todo.previous,todo.refresh,todo.toggle_group,todo.toggle_branch,todo.choose_tags confined=1
+view=1 kind=tree place=rail name=todo rev=2 state=ready busy=0 title=TODO badge=7 visible=1 nodes=10 message=7 in 3 files · 3 new vs main
+view=2 kind=table place=panel name=list rev=2 state=ready busy=0 title=TODO badge=7 visible=0 nodes=7 message=7 in 3 files · 3 new vs main
+
+row 0 d=0 open id=f:src/bucket.go label=bucket.go desc=src badge=3
+row 1 d=1 leaf id=i:src/bucket.go:7:5 label=TODO drop after v2 clients are gone desc=7 hl=0-4
+row 2 d=1 leaf id=i:src/bucket.go:8:5 label=FIXME clock skew when the node restarts desc=8 hl=0-5
+row 3 d=1 leaf id=i:src/bucket.go:11:5 label=HACK sleep until the store is ready desc=11 hl=0-4
+row 4 d=0 open id=f:src/store.py label=store.py desc=src badge=2
+row 5 d=1 leaf id=i:src/store.py:1:3 label=NOTE (mk) batch the writes desc=1 hl=0-4
+row 6 d=1 leaf id=i:src/store.py:3:13 label=TODO metrics for evictions desc=3 hl=0-4
+row 7 d=0 open id=f:web/client.ts label=client.ts desc=web badge=2
+row 8 d=1 leaf id=i:web/client.ts:2:6 label=TODO retry with backoff on 429 desc=2 hl=0-4
+row 9 d=1 leaf id=i:web/client.ts:4:6 label=BUG token refresh races desc=4 hl=0-3
+side=right prio=10 owner=flint-editor/todo item=count text=$(list) TODO 7 · +3 tooltip=7 tagged comments in 3 files\n3 added on this branch (against main)\nClick to show the list command=show shown=1
+active=bucket.go line=7
+deco tag-todo 7:5-7:9
+deco tag-fixme 8:5-8:10
+deco tag-hack 11:5-11:9
+active=bucket.go line=8
+active=bucket.go line=11
+active=bucket.go line=8
+
+row 0 d=0 open id=f:src/bucket.go label=bucket.go desc=src badge=1
+row 1 d=1 leaf cur id=i:src/bucket.go:8:5 label=FIXME clock skew when the node restarts desc=8 hl=0-5
+row 2 d=0 open id=f:web/client.ts label=client.ts desc=web badge=2
+row 3 d=1 leaf id=i:web/client.ts:2:6 label=TODO retry with backoff on 429 desc=2 hl=0-4
+row 4 d=1 leaf id=i:web/client.ts:4:6 label=BUG token refresh races desc=4 hl=0-3
+
+row 0 d=0 open id=t:TODO label=TODO badge=1
+row 1 d=1 leaf id=i:web/client.ts:2:6 label=retry with backoff on 429 desc=web/client.ts:2
+row 2 d=0 open id=t:FIXME label=FIXME badge=1
+row 3 d=1 leaf id=i:src/bucket.go:8:5 label=clock skew when the node restarts desc=src/bucket.go:8
+row 4 d=0 open id=t:BUG label=BUG badge=1
+row 5 d=1 leaf id=i:web/client.ts:4:6 label=token refresh races desc=web/client.ts:4
+terminals=0 open=1
+flint-editor/todo.list title=TODO badge=7 visible chosen focus
+tab flint-editor/todo.list
+
+columns=Tag:left:9:sort|Text:left:0:sort|Where:left:30:sort|Branch:left:8:sort sorted=0
+row 0 d=0 leaf id=i:src/bucket.go:7:5 label=TODO cells=drop after v2 clients are gone|src/bucket.go:7|
+row 1 d=0 leaf id=i:src/bucket.go:8:5 label=FIXME cells=clock skew when the node restarts|src/bucket.go:8|added
+row 2 d=0 leaf id=i:src/bucket.go:11:5 label=HACK cells=sleep until the store is ready|src/bucket.go:11|
+row 3 d=0 leaf id=i:src/store.py:1:3 label=NOTE cells=(mk) batch the writes|src/store.py:1|
+row 4 d=0 leaf id=i:src/store.py:3:13 label=TODO cells=metrics for evictions|src/store.py:3|
+row 5 d=0 leaf id=i:web/client.ts:2:6 label=TODO cells=retry with backoff on 429|web/client.ts:2|added
+row 6 d=0 leaf id=i:web/client.ts:4:6 label=BUG cells=token refresh races|web/client.ts:4|added
+deco tag-note 1:3-1:7
+deco tag-todo 3:13-3:17
+deco tag-fixme 4:3-4:8
+
+row 0 d=0 open id=f:src/bucket.go label=bucket.go desc=src badge=3
+row 1 d=1 leaf id=i:src/bucket.go:7:5 label=TODO drop after v2 clients are gone desc=7 hl=0-4
+row 2 d=1 leaf id=i:src/bucket.go:8:5 label=FIXME clock skew when the node restarts desc=8 hl=0-5
+row 3 d=1 leaf id=i:src/bucket.go:11:5 label=HACK sleep until the store is ready desc=11 hl=0-4
+row 4 d=0 open id=f:src/store.py label=store.py desc=src badge=3
+row 5 d=1 leaf id=i:src/store.py:1:3 label=NOTE (mk) batch the writes desc=1 hl=0-4
+row 6 d=1 leaf id=i:src/store.py:3:13 label=TODO metrics for evictions desc=3 hl=0-4
+row 7 d=1 leaf id=i:src/store.py:4:3 label=FIXME typed now desc=4 hl=0-5
+row 8 d=0 open id=f:web/client.ts label=client.ts desc=web badge=2
+row 9 d=1 leaf id=i:web/client.ts:2:6 label=TODO retry with backoff on 429 desc=2 hl=0-4
+row 10 d=1 leaf id=i:web/client.ts:4:6 label=BUG token refresh races desc=4 hl=0-3
+
+row 0 d=0 open id=f:src/bucket.go label=bucket.go desc=src badge=3
+row 1 d=1 leaf id=i:src/bucket.go:7:5 label=TODO drop after v2 clients are gone desc=7 hl=0-4
+row 2 d=1 leaf id=i:src/bucket.go:8:5 label=FIXME clock skew when the node restarts desc=8 hl=0-5
+row 3 d=1 leaf id=i:src/bucket.go:11:5 label=HACK sleep until the store is ready desc=11 hl=0-4
+row 4 d=0 open id=f:src/store.py label=store.py desc=src badge=3
+row 5 d=1 leaf id=i:src/store.py:1:3 label=NOTE (mk) batch the writes desc=1 hl=0-4
+row 6 d=1 leaf id=i:src/store.py:3:13 label=TODO metrics for evictions desc=3 hl=0-4
+row 7 d=1 leaf id=i:src/store.py:4:3 label=FIXME typed now desc=4 hl=0-5
+row 8 d=0 open id=f:web/client.ts label=client.ts desc=web badge=2
+row 9 d=1 leaf id=i:web/client.ts:2:6 label=TODO retry with backoff on 429 desc=2 hl=0-4
+row 10 d=1 leaf id=i:web/client.ts:4:6 label=BUG token refresh races desc=4 hl=0-3
+side=right prio=10 owner=flint-editor/todo item=count text=$(list) TODO 8 · +4 tooltip=8 tagged comments in 3 files\n4 added on this branch (against main)\nClick to show the list command=show shown=1
+
+row 0 d=0 open id=f:src/bucket.go label=bucket.go desc=src badge=1
+row 1 d=1 leaf id=i:src/bucket.go:7:5 label=TODO drop after v2 clients are gone desc=7 hl=0-4
+row 2 d=0 open id=f:src/store.py label=store.py desc=src badge=1
+row 3 d=1 leaf id=i:src/store.py:3:13 label=TODO metrics for evictions desc=3 hl=0-4
+row 4 d=0 open id=f:web/client.ts label=client.ts desc=web badge=1
+row 5 d=1 leaf id=i:web/client.ts:2:6 label=TODO retry with backoff on 429 desc=2 hl=0-4
+deco tag-todo 3:13-3:17
